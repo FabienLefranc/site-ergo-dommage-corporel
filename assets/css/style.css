@@ -423,3 +423,6 @@ html[data-contrast="high"] .page-hero { background: #000; }
 /* Encadré ATP (accueil) : intitulés des cartes de comparaison */
 .figure-box .compare strong { display: block; font-family: var(--font-title); font-size: 1.15rem; margin-bottom: 6px; }
 .figure-box .compare .after strong { color: var(--ochre-light); }
+
+/* Logo FL (toit) : fichier SVG, forme et couleurs incluses */
+img.brand-mark { background: none; border-radius: 0; display: block; }
