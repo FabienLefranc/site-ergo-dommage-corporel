@@ -440,8 +440,9 @@ img.brand-mark { background: none; border-radius: 0; display: block; }
 .sources li { margin-bottom: .7em; overflow-wrap: anywhere; }
 .sources li:target { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
 .table-scroll { overflow-x: auto; margin: 0 0 1em; }
-.data-table { width: 100%; border-collapse: collapse; background: var(--paper); font-size: .97rem; min-width: 560px; }
-.data-table th, .data-table td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
-.data-table thead th { background: var(--petrol-soft); color: var(--petrol-dark); }
-.data-table tbody th { color: var(--petrol-dark); }
+.data-table { width: 100%; border-collapse: collapse; background: var(--paper); font-size: .97rem; min-width: 560px; border: 2px solid var(--petrol); }
+.data-table th, .data-table td { border: 1px solid var(--petrol); padding: 12px 14px; text-align: left; vertical-align: top; }
+.data-table thead th { background: var(--petrol); color: #fff; font-weight: 700; }
+.data-table tbody th { background: var(--petrol-soft); color: var(--petrol-dark); width: 22%; }
+.data-table tbody tr:nth-child(even) td { background: var(--sand); }
 html[data-contrast="high"] .data-table th, html[data-contrast="high"] .data-table td { border: 2px solid #000; }
