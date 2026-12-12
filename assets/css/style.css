@@ -78,6 +78,13 @@ li { margin-bottom: .35em; }
 
 /* ---------- Barre d'accessibilité ---------- */
 .a11y-bar { background: var(--petrol-dark); color: #fff; font-size: .9rem; }
+
+/* Bandeau pré-site (phase 1 : jusqu'à l'installation, été 2027) */
+.notice-bar { background: var(--petrol-soft); color: var(--ink); border-bottom: 1px solid var(--line); font-size: .95rem; }
+.notice-bar p { margin: 0; padding: 10px 0; }
+.notice-bar strong { color: var(--petrol-dark); }
+html[data-contrast="high"] .notice-bar { background: #fff; color: #000; border-bottom: 2px solid #000; }
+html[data-contrast="high"] .notice-bar strong { color: #000; }
 .a11y-bar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 40px; flex-wrap: wrap; }
 .a11y-bar p { margin: 0; opacity: .95; }
 .a11y-tools { display: flex; gap: 6px; align-items: center; }
@@ -360,13 +367,13 @@ fieldset.field { border: 0; padding: 0; margin: 0 0 18px; }
 .mobile-call { display: none; }
 @media (max-width: 640px) {
   .mobile-call { display: flex; position: fixed; bottom: 14px; left: 16px; right: 16px; z-index: 60; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
-  body { padding-bottom: 76px; }
 }
 
 /* Apparition douce */
-.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
-.reveal.in { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+/* Le contenu reste visible si le JavaScript ne s'exécute pas (classe .js posée par main.js) */
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }
 
 /* ---------- Photos ---------- */
 .card.has-photo { padding-top: 0; overflow: hidden; }
@@ -398,7 +405,7 @@ html[data-contrast="high"] .page-hero { background: #000; }
 .chips-list li { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: .92rem; color: var(--petrol-dark); }
 
 @media print {
-  .a11y-bar, .site-header, .site-footer, .mobile-call, .cta, .page-hero, .cv-print, .skip-link { display: none !important; }
+  .a11y-bar, .notice-bar, .site-header, .site-footer, .mobile-call, .cta, .page-hero, .cv-print, .skip-link { display: none !important; }
   body { background: #fff; font-size: 11pt; }
   section { padding: 16px 0; }
   .reveal { opacity: 1 !important; transform: none !important; }

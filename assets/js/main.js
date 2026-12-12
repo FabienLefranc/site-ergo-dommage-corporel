@@ -1,5 +1,6 @@
 (function () {
   var root = document.documentElement;
+  root.classList.add("js");
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function save(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
