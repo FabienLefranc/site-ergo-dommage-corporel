@@ -1,0 +1,19 @@
+# Hostinger (LiteSpeed/Apache) — fabienlefranc.fr
+Options -Indexes
+RewriteEngine On
+
+# https obligatoire, sans www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://fabienlefranc.fr%{REQUEST_URI} [L,R=301]
+
+# Fichiers internes jamais servis
+RedirectMatch 404 ^/(\.git|\.claude|README\.md)
+
+# Cache navigateur des ressources statiques
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>

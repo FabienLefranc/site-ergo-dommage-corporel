@@ -419,3 +419,7 @@ html[data-contrast="high"] .page-hero { background: #000; }
 .li-link svg { flex: none; }
 .cv-print { display: flex; flex-direction: column; gap: 10px; }
 .cv-print .btn svg { flex: none; }
+
+/* Encadré ATP (accueil) : intitulés des cartes de comparaison */
+.figure-box .compare strong { display: block; font-family: var(--font-title); font-size: 1.15rem; margin-bottom: 6px; }
+.figure-box .compare .after strong { color: var(--ochre-light); }
