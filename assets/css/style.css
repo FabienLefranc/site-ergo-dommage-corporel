@@ -426,3 +426,22 @@ html[data-contrast="high"] .page-hero { background: #000; }
 
 /* Logo FL (toit) : fichier SVG, forme et couleurs incluses */
 img.brand-mark { background: none; border-radius: 0; display: block; }
+
+/* ---------- Pages de référence (GEO) : aide humaine, sapiteur, logement/véhicule ---------- */
+.article-geo { margin-inline: auto; }
+.article-meta { color: var(--muted); font-size: .95rem; }
+.article-geo .note { margin: 1.4em 0; }
+.article-geo ol { padding-left: 1.4em; }
+.article-geo ol li { margin-bottom: .6em; }
+.article-geo .faq { margin-top: 12px; }
+.ref { font-size: .85em; text-decoration: none; white-space: nowrap; }
+.article-disclaimer { color: var(--muted); font-size: .95rem; margin-top: 24px; }
+.sources { font-size: .95rem; color: var(--muted); padding-left: 1.4em; }
+.sources li { margin-bottom: .7em; overflow-wrap: anywhere; }
+.sources li:target { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
+.table-scroll { overflow-x: auto; margin: 0 0 1em; }
+.data-table { width: 100%; border-collapse: collapse; background: var(--paper); font-size: .97rem; min-width: 560px; }
+.data-table th, .data-table td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.data-table thead th { background: var(--petrol-soft); color: var(--petrol-dark); }
+.data-table tbody th { color: var(--petrol-dark); }
+html[data-contrast="high"] .data-table th, html[data-contrast="high"] .data-table td { border: 2px solid #000; }
