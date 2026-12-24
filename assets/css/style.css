@@ -465,3 +465,97 @@ html[data-contrast="high"] .data-table th, html[data-contrast="high"] .data-tabl
   .cookie-choix .btn { flex: 1; min-width: 0; }
 }
 @media print { .cookie-banner { display: none; } }
+
+/* ---------- Pages de référence : éléments plus larges que le texte ---------- */
+.article-geo .large { width: min(1060px, 100vw - 32px); margin: 1.6em 0 2em 50%; transform: translateX(-50%); background: var(--paper); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: clamp(16px, 3vw, 32px); }
+.article-geo h3 { margin-top: 1.6em; scroll-margin-top: 100px; }
+html:not(.js) .si-js, html:not(.js) .filtres { display: none; }
+
+/* ---------- Semaine type (aide humaine) ---------- */
+.filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.filtres button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 2px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 1rem; line-height: 1.2; cursor: pointer; }
+.filtres button:hover { border-color: var(--petrol); }
+.filtres button[aria-pressed="true"] { background: var(--petrol); border-color: var(--petrol); color: #fff; }
+.filtres i { width: 18px; height: 18px; border-radius: 5px; flex: none; }
+.bloc-a { background: var(--petrol); color: #fff; border: 2px solid var(--petrol); }
+.bloc-s { background: var(--ochre-light); color: var(--ink); border: 2px solid var(--ochre); }
+.bloc-v { background: var(--petrol-soft); color: var(--ink); border: 2px dashed var(--petrol); }
+.filtres button[aria-pressed="true"] i { box-shadow: 0 0 0 2px #fff; }
+.semaine-grille { display: grid; gap: 8px; container-type: inline-size; }
+.semaine-heures { position: relative; height: 1.5em; margin-left: 96px; font-size: .88rem; color: var(--muted); }
+.semaine-heures span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.semaine-heures span:first-child { transform: none; }
+.semaine-heures span:last-child { transform: translateX(-100%); }
+.semaine-jour { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; }
+.semaine-nom { font-weight: 700; color: var(--petrol-dark); }
+.semaine-ligne { position: relative; height: 46px; border-radius: 8px; background: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 20%) var(--sand); }
+.bloc { position: absolute; top: 3px; bottom: 3px; display: flex; align-items: center; justify-content: center; padding: 0 3px; border-radius: 7px; font-size: .82rem; line-height: 1.1; text-align: center; overflow: hidden; transition: opacity .2s; }
+.bloc b { display: none; }
+.bloc.efface { opacity: .13; }
+.semaine figcaption { margin-top: 16px; font-size: .95rem; color: var(--muted); }
+.semaine-texte { margin-top: 12px; }
+.semaine-texte summary { cursor: pointer; font-weight: 700; color: var(--petrol); padding: 8px 0; }
+.semaine-texte ul { margin: 8px 0 0; }
+/* Pas assez de place pour les mots (petit écran ou texte agrandi) : initiale de l'aide */
+@container (max-width: 60rem) {
+  .semaine-heures { margin-left: 3rem; }
+  .semaine-jour { grid-template-columns: 3rem minmax(0, 1fr); }
+  .semaine-nom span, .bloc > span { display: none; }
+  .bloc { padding: 0; font-size: .9rem; }
+  .bloc b { display: block; }
+}
+@media (max-width: 560px) { .filtres { display: grid; } .filtres button { justify-content: flex-start; } .filtres strong { margin-left: auto; } }
+
+/* ---------- Plan du logement (logement et véhicule) ---------- */
+/* #plan-maison est repris dans chaque pièce par <use> : garder ce sélecteur, il s'applique aussi aux copies */
+.dessin { display: block; width: 100%; height: auto; fill: none; stroke: var(--petrol-dark); stroke-width: 1.8; stroke-linejoin: round; }
+#plan-maison .mur { stroke-width: 9; stroke-linecap: square; }
+#plan-maison .tiret { stroke-dasharray: 7 6; }
+#plan-maison .tour { stroke-dasharray: 4 5; stroke: var(--ochre); }
+#plan-maison .rail { stroke: var(--ochre); stroke-width: 4; stroke-dasharray: 14 5; }
+#plan-maison .rail2 { stroke: var(--ochre); stroke-width: 3; }
+#plan-maison .barre { stroke: var(--ochre); stroke-width: 5; stroke-linecap: round; }
+#plan-maison .barre2 { stroke-width: 3.5; }
+#plan-maison .plein { fill: var(--ochre-light); }
+.reperes circle { fill: var(--ochre); stroke: var(--paper); stroke-width: 1.5; }
+.reperes text { fill: #fff; stroke: none; text-anchor: middle; font-family: var(--font-body); font-weight: 700; }
+.plan { position: relative; aspect-ratio: 970 / 660; }
+.plan .dessin { position: absolute; inset: 0; height: 100%; pointer-events: none; }
+.plan button { position: absolute; padding: 0; border: 0; background: transparent; color: var(--petrol-dark); font: inherit; font-weight: 700; font-size: 1rem; line-height: 1.15; cursor: pointer; transition: background-color .2s; }
+.plan button span { position: absolute; z-index: 2; transform: translate(-50%, -50%); padding: 5px 10px; border-radius: 999px; background: var(--paper); box-shadow: 0 0 0 1.5px var(--petrol); width: max-content; max-width: 8.5em; }
+.plan button:hover { background: var(--sand); }
+.plan button[aria-pressed="true"] { background: var(--petrol-soft); }
+.plan button[aria-pressed="true"] span { background: var(--petrol); color: #fff; }
+.plan button:focus-visible { z-index: 3; }
+html:not(.js) .plan button { pointer-events: none; background: transparent; }
+html:not(.js) .plan button span { background: var(--paper); color: var(--petrol-dark); }
+.piece { padding: 24px 0 0; }
+.piece-dessin { background: var(--sand); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.piece-dessin .dessin { width: auto; max-width: 100%; max-height: 290px; height: auto; margin-inline: auto; }
+.piece h4 { font-size: 1.45rem; margin-bottom: .25em; }
+.piece-texte > p { color: var(--muted); }
+.article-geo .points { list-style: none; counter-reset: point; padding: 0; margin: 0; }
+.article-geo .points li { counter-increment: point; position: relative; padding-left: 40px; margin-bottom: .7em; line-height: 1.5; }
+.points li::before { content: counter(point); position: absolute; left: 0; top: 0; width: 27px; height: 27px; border-radius: 50%; background: var(--ochre); color: #fff; font-weight: 700; font-size: .92rem; display: grid; place-items: center; }
+.points strong { color: var(--petrol-dark); }
+.plan-legende { font-size: .95rem; color: var(--muted); margin: 20px 0 0; }
+@media screen {
+  .js .piece:not(.active) { display: none; }
+}
+@media screen and (min-width: 961px) {
+  .js .plan-outil { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; gap: 20px 36px; }
+  .js .piece.active { display: contents; }
+  .js .plan, .js .piece-dessin { grid-column: 1; }
+  .js .piece-texte { grid-column: 2; grid-row: 1 / span 2; }
+  .js .plan-legende { grid-column: 1 / -1; margin: 0; }
+}
+@media (max-width: 960px) { .piece-texte { margin-top: 20px; } }
+@media (max-width: 600px) {
+  .plan button { font-size: .8rem; }
+  .plan button span { padding: 3px 7px; max-width: 6em; border-radius: 10px; }
+  .piece-dessin { padding: 6px; }
+}
+html[data-contrast="high"] .plan button[aria-pressed="true"] { background: #ffe600; }
+html[data-contrast="high"] #plan-maison .plein { fill: #fff; }
+html[data-contrast="high"] .article-geo .large { border: 2px solid #000; box-shadow: none; }
+@media print { .filtres, .plan button { display: none; } .piece { break-inside: avoid; } .article-geo .large { width: 100%; margin-left: 0; transform: none; box-shadow: none; } }

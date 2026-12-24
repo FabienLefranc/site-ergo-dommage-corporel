@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -31,7 +31,7 @@
    "description": "Après un accident, comment est évalué le besoin en aide humaine (tierce personne) ? Définition, nomenclature Dintilhac, méthode de l'ergothérapeute.",
    "inLanguage": "fr-FR",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-24",
    "image": "https://fabienlefranc.fr/assets/img/fabien-lefranc.jpg",
    "mainEntityOfPage": "https://fabienlefranc.fr/aide-humaine-tierce-personne.html",
    "author": {
@@ -200,6 +200,35 @@
       <p>Tout est passé en revue : les actes essentiels (se laver, s'habiller, manger, aller aux toilettes, se déplacer), puis les activités élaborées (repas, ménage, courses, budget et papiers, enfants, vie sociale).</p>
       <p>Le résultat est un besoin chiffré en heures, justifié activité par activité, avec la qualification nécessaire de l'intervenant : aide non spécialisée ou personnel formé.</p>
 
+      <!-- Semaine type (exemple fictif) : heures affichées calculées à partir des blocs -->
+      <h3 id="semaine-type">À quoi ressemble une semaine type&nbsp;?</h3>
+      <p>Reprenons M. A., l'exemple fictif ci-dessus. Il vit chez lui et n'a besoin d'aide que le jour. Chaque bloc correspond à un moment où quelqu'un doit être présent. L'aide active, la plus visible, ne représente que 9&nbsp;heures sur 51.</p>
+      <figure class="large semaine" data-semaine>
+        <div class="filtres" role="group" aria-label="Afficher une forme d'aide"><button type="button" data-filtre="tout" aria-pressed="true">Toute la semaine <strong>51 h</strong></button><button type="button" data-filtre="a" aria-pressed="false"><i class="bloc-a" aria-hidden="true"></i>Aide active <strong>9 h</strong></button><button type="button" data-filtre="s" aria-pressed="false"><i class="bloc-s" aria-hidden="true"></i>Stimulation <strong>22 h</strong></button><button type="button" data-filtre="v" aria-pressed="false"><i class="bloc-v" aria-hidden="true"></i>Surveillance <strong>20 h</strong></button></div>
+        <div class="semaine-grille" aria-hidden="true">
+          <div class="semaine-heures"><span style="left:0.00%">7&nbsp;h</span><span style="left:20.00%">10&nbsp;h</span><span style="left:40.00%">13&nbsp;h</span><span style="left:60.00%">16&nbsp;h</span><span style="left:80.00%">19&nbsp;h</span><span style="left:100.00%">22&nbsp;h</span></div>
+          <div class="semaine-jour"><span class="semaine-nom">Lun<span>di</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:46.67%;width:13.33%"><b>S</b><span>Courses</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Mar<span>di</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-s" data-aide="s" style="left:20.00%;width:6.67%"><b>S</b><span>Agenda</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-a" data-aide="a" style="left:46.67%;width:20.00%"><b>A</b><span>Rendez-vous médical</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Mer<span>credi</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-a" data-aide="a" style="left:20.00%;width:13.33%"><b>A</b><span>Ménage</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:53.33%;width:13.33%"><b>S</b><span>Démarches</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Jeu<span>di</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-a" data-aide="a" style="left:46.67%;width:13.33%"><b>A</b><span>Trajet, kiné</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Ven<span>dredi</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-s" data-aide="s" style="left:20.00%;width:6.67%"><b>S</b><span>Agenda</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:46.67%;width:13.33%"><b>S</b><span>Courses</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Sam<span>edi</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-a" data-aide="a" style="left:20.00%;width:13.33%"><b>A</b><span>Ménage</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-v" data-aide="v" style="left:46.67%;width:20.00%"><b>V</b><span>Sortie accompagnée</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+          <div class="semaine-jour"><span class="semaine-nom">Dim<span>anche</span></span><div class="semaine-ligne"><span class="bloc bloc-s" data-aide="s" style="left:3.33%;width:6.67%"><b>S</b><span>Toilette</span></span><span class="bloc bloc-v" data-aide="v" style="left:33.33%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-v" data-aide="v" style="left:46.67%;width:20.00%"><b>V</b><span>Visite en famille</span></span><span class="bloc bloc-v" data-aide="v" style="left:80.00%;width:6.67%"><b>V</b><span>Repas</span></span><span class="bloc bloc-s" data-aide="s" style="left:93.33%;width:6.67%"><b>S</b><span>Coucher</span></span></div></div>
+        </div>
+        <figcaption>Exemple fictif, à titre d'illustration. Total&nbsp;: 51&nbsp;heures par semaine. Chaque situation demande sa propre évaluation.</figcaption>
+        <details class="semaine-texte"><summary>Lire la semaine en texte</summary>
+          <ul>
+            <li><strong>Lundi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 16 h, courses (stimulation)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Mardi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 10 h à 11 h, agenda (stimulation)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 17 h, rendez-vous médical (aide active)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Mercredi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 10 h à 12 h, ménage (aide active)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 15 h à 17 h, démarches (stimulation)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Jeudi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 16 h, trajet, kiné (aide active)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Vendredi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 10 h à 11 h, agenda (stimulation)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 16 h, courses (stimulation)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Samedi</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 10 h à 12 h, ménage (aide active)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 17 h, sortie accompagnée (surveillance)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+            <li><strong>Dimanche</strong>&nbsp;: 7 h 30 à 8 h 30, toilette (stimulation)&nbsp;; 12 h à 13 h, repas (surveillance)&nbsp;; 14 h à 17 h, visite en famille (surveillance)&nbsp;; 19 h à 20 h, repas (surveillance)&nbsp;; 21 h à 22 h, coucher (stimulation).</li>
+          </ul>
+        </details>
+      </figure>
+
       <h2>Qu'apporte le rapport de l'ergothérapeute à l'avocat et à l'expert&nbsp;?</h2>
       <p>L'expert médical décrit les lésions et les séquelles, sans toujours pouvoir observer la victime chez elle. Le référentiel indicatif d'indemnisation utilisé par de nombreux praticiens rappelle d'ailleurs que, pour décrire la vie quotidienne du blessé, l'expert peut recueillir tous avis techniques, « notamment celui d'un ergothérapeute » <a class="ref" href="#src-1" aria-label="source 1">[1]</a>.</p>
       <ul class="checks">
@@ -308,6 +337,7 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/reperes.js"></script>
 <script src="assets/js/mesure-audience.js"></script>
 </body>
 </html>
